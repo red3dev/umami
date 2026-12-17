@@ -1,3 +1,10 @@
+[build]
+command = "pnpm build"
+
+[build.environment]
+# package.json pins engines.pnpm; Netlify's default pnpm is older and refuses to install.
+PNPM_VERSION = "12.3.4"
+
 [functions]
 included_files = ["node_modules/.geo/**"]
 
